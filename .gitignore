@@ -1,0 +1,6 @@
+build/
+out/
+.vs/
+CMakeUserPresets.json
+.DS_Store
+Thumbs.db
